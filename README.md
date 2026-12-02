@@ -51,6 +51,8 @@ npm install
 npm run dev
 ```
 
+🔗 **Live Prototype:** [View Prototype](https://drive.google.com/drive/folders/1L8yF76TBK7AOLu6MI3mWdncHYno_wXYP?usp=drive_link)
+
 ---
 
 ## 👥 Team
